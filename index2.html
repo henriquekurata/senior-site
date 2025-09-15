@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - SêniOR</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 350px;
+    }
+
+    .logo {
+      width: 180px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: #003366;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .input-group {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    .input-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    .show-password {
+      margin-top: 5px;
+      font-size: 14px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: #003366;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background: #00509e;
+    }
+
+    .link {
+      display: block;
+      margin-top: 15px;
+      font-size: 14px;
+      color: #00509e;
+      text-decoration: none;
+    }
+
+    .link:hover {
+      text-decoration: underline;
+    }
+
+    .mensagem-erro {
+      color: red;
+      font-size: 16px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="logo-senior.png" alt="Logo Sênior" class="logo">
+    <h1>Bem-vindo ao SêniOR</h1>
+
+    <form id="loginForm">
+      <div class="input-group">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="Digite seu e-mail">
+      </div>
+
+      <div class="input-group">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" placeholder="Digite sua senha">
+        <div class="show-password">
+          <input type="checkbox" id="mostrarSenha"> <label for="mostrarSenha">Mostrar senha</label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn">Entrar</button>
+    </form>
+
+    <div id="mensagem" class="mensagem-erro"></div>
+
+    <a href="#" class="link">Esqueci minha senha</a>
+    <a href="#" class="link">Criar nova conta</a>
+  </div>
+
+  <script>
+    const form = document.getElementById('loginForm');
+    const email = document.getElementById('email');
+    const senha = document.getElementById('senha');
+    const mensagem = document.getElementById('mensagem');
+    const mostrarSenha = document.getElementById('mostrarSenha');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      mensagem.textContent = '';
+
+      if (email.value.trim() === '' || senha.value.trim() === '') {
+        mensagem.textContent = 'Por favor, preencha todos os campos.';
+        return;
+      }
+
+      // Simulação de login (substitua com verificação real depois)
+      if (email.value === 'usuario@exemplo.com' && senha.value === '1234') {
+        window.location.href = 'index.html'; // Redireciona para a página principal
+      } else {
+        mensagem.textContent = 'E-mail ou senha incorretos.';
+      }
+    });
+
+    mostrarSenha.addEventListener('change', function() {
+      senha.type = this.checked ? 'text' : 'password';
+    });
+  </script>
+</body>
+</html>

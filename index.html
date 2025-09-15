@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SêniOR - Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f4f6f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .header h2 {
+      color: #003366;
+      margin: 10px 0 5px;
+    }
+
+    .header p {
+      color: #444;
+      font-size: 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 600px;
+    }
+
+    a.card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    a.card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      background: #f0f8ff;
+    }
+
+    .card img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      color: #003366;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h2>Bem-vindo(a), Fulano!</h2>
+    <p>Hoje é 15/09/2025 - 20:30</p>
+    <p>O que você deseja fazer agora?</p>
+  </div>
+
+  <div class="grid">
+    <a href="agenda.html" class="card">
+      <img src="https://img.icons8.com/color/96/pill.png" alt="Agenda">
+      <h3>Agenda</h3>
+    </a>
+
+    <a href="atividades.html" class="card">
+      <img src="https://img.icons8.com/color/96/puzzle.png" alt="Atividades">
+      <h3>Atividades</h3>
+    </a>
+
+    <a href="forum.html" class="card">
+      <img src="https://img.icons8.com/color/96/conference-call.png" alt="Fórum">
+      <h3>Fórum</h3>
+    </a>
+
+    <a href="servicos.html" class="card">
+      <img src="https://img.icons8.com/color/96/doctor-male.png" alt="Serviços">
+      <h3>Serviços</h3>
+    </a>
+  </div>
+</body>
+</html>
