@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SêniOR - Menu</title>
   <style>
     body {
@@ -38,7 +38,7 @@
       max-width: 600px;
     }
 
-    a.card {
+    .card {
       background: #fff;
       border-radius: 15px;
       padding: 20px;
@@ -46,12 +46,9 @@
       box-shadow: 0 4px 12px rgba(0,0,0,0.08);
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
-      text-decoration: none;
-      color: inherit;
-      display: block;
     }
 
-    a.card:hover {
+    .card:hover {
       transform: translateY(-3px);
       box-shadow: 0 6px 15px rgba(0,0,0,0.15);
       background: #f0f8ff;
@@ -68,9 +65,33 @@
       color: #003366;
       margin: 0;
     }
+
+    .login-button {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #003366;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .login-button:hover {
+      background: #00509e;
+    }
   </style>
 </head>
 <body>
+
+  <!-- Botão de login no canto superior direito -->
+  <a href="login.html">
+    <button class="login-button">Entrar</button>
+  </a>
+
   <div class="header">
     <h2>Bem-vindo(a), Fulano!</h2>
     <p>Hoje é 15/09/2025 - 20:30</p>
@@ -78,25 +99,25 @@
   </div>
 
   <div class="grid">
-    <a href="agenda.html" class="card">
+    <div class="card">
       <img src="https://img.icons8.com/color/96/pill.png" alt="Agenda">
       <h3>Agenda</h3>
-    </a>
+    </div>
 
-    <a href="atividades.html" class="card">
+    <div class="card">
       <img src="https://img.icons8.com/color/96/puzzle.png" alt="Atividades">
       <h3>Atividades</h3>
-    </a>
+    </div>
 
-    <a href="forum.html" class="card">
+    <div class="card">
       <img src="https://img.icons8.com/color/96/conference-call.png" alt="Fórum">
       <h3>Fórum</h3>
-    </a>
+    </div>
 
-    <a href="servicos.html" class="card">
+    <div class="card">
       <img src="https://img.icons8.com/color/96/doctor-male.png" alt="Serviços">
       <h3>Serviços</h3>
-    </a>
+    </div>
   </div>
 </body>
 </html>
